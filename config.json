@@ -1,0 +1,48 @@
+{
+  "zona_horaria": "Europe/Madrid",
+  "horario": {
+    "dias": [0, 1, 2, 3, 4],
+    "inicio": "07:31",
+    "fin": "22:59"
+  },
+  "tramo_pct": 5,
+  "rebote_pct": 5,
+  "cupo_diario": 800,
+  "margen_cupo": 25,
+  "max_revisiones_por_ejecucion": 3,
+  "minutos_entre_ejecuciones": 5,
+  "historico_dias": 400,
+  "activos": [
+    {
+      "id": "msci",
+      "nombre": "MSCI World",
+      "rol": "core",
+      "fuentes": [
+        {"symbol": "EUNL", "exchange": "XETR", "moneda": "EUR", "etiqueta": "EUNL"},
+        {"symbol": "IWDA", "exchange": "Euronext", "moneda": "EUR", "etiqueta": "IWDA"},
+        {"symbol": "URTH", "moneda": "USD", "a_eur": true, "solo_horario_eeuu": true,
+         "etiqueta": "URTH en €, sigue al MSCI World"}
+      ]
+    },
+    {
+      "id": "oro",
+      "nombre": "Oro",
+      "rol": "core",
+      "fuentes": [
+        {"symbol": "PPFB", "exchange": "XETR", "moneda": "EUR", "etiqueta": "iShares Physical Gold"},
+        {"symbol": "XAU/EUR", "moneda": "EUR", "etiqueta": "oro en €"},
+        {"symbol": "XAU/USD", "moneda": "USD", "a_eur": true, "etiqueta": "oro en €"}
+      ]
+    },
+    {
+      "id": "nvda",
+      "nombre": "Nvidia",
+      "rol": "satelite",
+      "fuentes": [
+        {"symbol": "NVDA", "moneda": "USD", "solo_horario_eeuu": true, "etiqueta": "NVDA"}
+      ]
+    }
+  ],
+  "plan_escalonado_pct_caja": {"5": 10, "10": 15, "15": 20, "20": 25, "25": 30},
+  "reparto_core_si_caen_a_la_vez": {"msci": 80, "oro": 20}
+}

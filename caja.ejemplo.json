@@ -1,0 +1,18 @@
+{
+  "saldo": 615.00,
+  "fecha": "2026-12-14",
+  "dinero_compras": 40.00,
+  "ingreso_mensual_caja": 80,
+  "ingreso_mensual_compras": 80,
+  "compra_semanal": 20,
+  "ultima_compra": "2026-12-09",
+  "retencion_pct": 19,
+  "tipos": [
+    {"desde": "2026-12-14", "tin": 3.0},
+    {"desde": "2027-02-09", "tin": 2.5}
+  ],
+  "movimientos": [
+    {"fecha": "2026-12-15", "importe": -40, "nota": "Compra extra MSCI World (tramo -5%)"},
+    {"fecha": "2026-12-16", "importe": -20, "nota": "Compra extra oro (tramo -25%)"}
+  ]
+}
