@@ -1,1 +1,31 @@
-{}
+{
+  "activos": {
+    "msci": {
+      "pico": 185.4791760998734,
+      "fecha_pico": "2026-12-03",
+      "suelo": 173.37553251719368,
+      "fecha_suelo": "2026-12-15",
+      "tramo_avisado": 5,
+      "fuente": "URTH"
+    },
+    "oro": {
+      "pico": 3524.5944314266026,
+      "fecha_pico": "2026-12-09",
+      "suelo": 3411.6563238292047,
+      "fecha_suelo": "2026-12-14",
+      "tramo_avisado": 0,
+      "fuente": "XAU/USD",
+      "ultimo_precio": 3452.0458810968757,
+      "ultima_lectura": "2026-12-17T08:30+01:00"
+    }
+  },
+  "creditos": {
+    "fecha": "2026-12-17",
+    "usados": 16
+  },
+  "fallos": {
+    "nvda": "2026-12-17"
+  },
+  "apertura": "2026-12-17",
+  "ultima_ejecucion": "2026-12-17T08:30+01:00"
+}
