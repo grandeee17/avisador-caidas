@@ -13,12 +13,12 @@
     "oro": {
       "pico": 3524.5944314266026,
       "fecha_pico": "2026-12-09",
-      "suelo": 3364.046752857691,
+      "suelo": 3358.274578297499,
       "fecha_suelo": "2026-12-22",
       "tramo_avisado": 0,
       "fuente": "XAU/USD",
-      "ultimo_precio": 3364.414518831977,
-      "ultima_lectura": "2026-12-22T08:46+01:00"
+      "ultimo_precio": 3359.592483928838,
+      "ultima_lectura": "2026-12-22T09:37+01:00"
     },
     "nvda": {
       "pico": 142.83,
@@ -33,11 +33,11 @@
   },
   "creditos": {
     "fecha": "2026-12-22",
-    "usados": 9
+    "usados": 15
   },
   "fallos": {
     "nvda": "2026-12-17"
   },
   "apertura": "2026-12-22",
-  "ultima_ejecucion": "2026-12-22T08:46+01:00"
+  "ultima_ejecucion": "2026-12-22T09:37+01:00"
 }
