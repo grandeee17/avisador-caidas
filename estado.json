@@ -1,14 +1,14 @@
 {
   "activos": {
     "msci": {
-      "pico": 186.69854582473312,
+      "pico": 186.75604268389458,
       "fecha_pico": "2026-12-24",
-      "suelo": 186.69686215913336,
+      "suelo": 186.63168509112637,
       "fecha_suelo": "2026-12-24",
       "tramo_avisado": 0,
       "fuente": "URTH",
-      "ultimo_precio": 186.69686215913336,
-      "ultima_lectura": "2026-12-24T17:57+01:00"
+      "ultimo_precio": 186.63168509112637,
+      "ultima_lectura": "2026-12-24T18:32+01:00"
     },
     "oro": {
       "pico": 3524.5944314266026,
@@ -17,27 +17,27 @@
       "fecha_suelo": "2026-12-22",
       "tramo_avisado": 5,
       "fuente": "XAU/USD",
-      "ultimo_precio": 3391.615072842734,
-      "ultima_lectura": "2026-12-24T17:57+01:00"
+      "ultimo_precio": 3389.5009990289814,
+      "ultima_lectura": "2026-12-24T18:32+01:00"
     },
     "nvda": {
       "pico": 142.905,
       "fecha_pico": "2026-12-24",
-      "suelo": 142.4,
+      "suelo": 142.185,
       "fecha_suelo": "2026-12-24",
       "tramo_avisado": 0,
       "fuente": "NVDA",
-      "ultimo_precio": 142.4,
-      "ultima_lectura": "2026-12-24T17:57+01:00"
+      "ultimo_precio": 142.185,
+      "ultima_lectura": "2026-12-24T18:32+01:00"
     }
   },
   "creditos": {
     "fecha": "2026-12-24",
-    "usados": 105
+    "usados": 117
   },
   "fallos": {
     "nvda": "2026-12-17"
   },
   "apertura": "2026-12-24",
-  "ultima_ejecucion": "2026-12-24T17:57+01:00"
+  "ultima_ejecucion": "2026-12-24T18:32+01:00"
 }
