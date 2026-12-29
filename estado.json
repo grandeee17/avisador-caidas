@@ -17,8 +17,8 @@
       "fecha_suelo": "2026-12-22",
       "tramo_avisado": 5,
       "fuente": "XAU/USD",
-      "ultimo_precio": 3390.6579625172103,
-      "ultima_lectura": "2026-12-29T09:40+01:00"
+      "ultimo_precio": 3385.451407045065,
+      "ultima_lectura": "2026-12-29T10:33+01:00"
     },
     "nvda": {
       "pico": 142.905,
@@ -33,11 +33,11 @@
   },
   "creditos": {
     "fecha": "2026-12-29",
-    "usados": 15
+    "usados": 21
   },
   "fallos": {
     "nvda": "2026-12-17"
   },
   "apertura": "2026-12-29",
-  "ultima_ejecucion": "2026-12-29T09:40+01:00"
+  "ultima_ejecucion": "2026-12-29T10:33+01:00"
 }
