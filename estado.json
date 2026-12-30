@@ -7,8 +7,8 @@
       "fecha_suelo": "2026-12-30",
       "tramo_avisado": 0,
       "fuente": "URTH",
-      "ultimo_precio": 185.66941166482724,
-      "ultima_lectura": "2026-12-30T20:46+01:00"
+      "ultimo_precio": 185.96203200483095,
+      "ultima_lectura": "2026-12-30T21:30+01:00"
     },
     "oro": {
       "pico": 3524.5944314266026,
@@ -17,8 +17,8 @@
       "fecha_suelo": "2026-12-30",
       "tramo_avisado": 5,
       "fuente": "XAU/USD",
-      "ultimo_precio": 3326.744271820848,
-      "ultima_lectura": "2026-12-30T20:46+01:00"
+      "ultimo_precio": 3327.1224241394934,
+      "ultima_lectura": "2026-12-30T21:30+01:00"
     },
     "nvda": {
       "pico": 142.905,
@@ -27,17 +27,17 @@
       "fecha_suelo": "2026-12-30",
       "tramo_avisado": 5,
       "fuente": "NVDA",
-      "ultimo_precio": 135.83,
-      "ultima_lectura": "2026-12-30T20:46+01:00"
+      "ultimo_precio": 136.21,
+      "ultima_lectura": "2026-12-30T21:30+01:00"
     }
   },
   "creditos": {
     "fecha": "2026-12-30",
-    "usados": 147
+    "usados": 159
   },
   "fallos": {
     "nvda": "2026-12-17"
   },
   "apertura": "2026-12-30",
-  "ultima_ejecucion": "2026-12-30T20:46+01:00"
+  "ultima_ejecucion": "2026-12-30T21:30+01:00"
 }
